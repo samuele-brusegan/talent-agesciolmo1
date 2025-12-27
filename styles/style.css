@@ -1,0 +1,30 @@
+:root {
+    --cream-bg: #F9F2D7;
+    /* --purple: #59007E; */
+    --purple: #8c2fb5;
+    --yellow: #FFD97D;
+    --black: #000000;
+    --white: #FFFFFF;
+    --bubble-purple: #8c2fb5;
+    --bubble-purple-opacity: rgba(140, 47, 181, 0.6);
+}
+
+html, body {
+    width: 100%;
+    overflow-x: hidden;
+    position: relative;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--cream-bg);
+    color: var(--black);
+    font-family: 'Alexandria', sans-serif;
+    min-height: 100vh;
+}
+
+h1, h2, h3 {
+    font-weight: 900;
+    text-transform: uppercase;
+}
