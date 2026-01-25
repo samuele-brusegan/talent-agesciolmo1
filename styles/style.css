@@ -7,6 +7,23 @@
     --white: #FFFFFF;
     --bubble-purple: #8c2fb5;
     --bubble-purple-opacity: rgba(140, 47, 181, 0.6);
+
+    --background-color: var(--cream-bg);
+    --color-black: #000000;
+    --color-text-gray: #666666;
+    --color-border-gray: #E0E0E0;
+
+    --spacing-xs: 4px;
+    --spacing-sm: 8px;
+    --spacing-md: 16px;
+    --spacing-lg: 24px;
+    --spacing-xl: 32px;
+
+    --radius-xs: 4px;
+    --radius-sm: 8px;
+    --radius-md: 16px;
+    --radius-lg: 24px;
+    --radius-xl: 32px;
 }
 
 html, body {
